@@ -1,32 +1,43 @@
-# 🌟 Nethmi Ayesha — Aspiring SQL Developer / Database Engineer
+# 🌟 Nethmi Ayesha - Aspiring Data Analyst
 
 <p align="center">
-  <img src="https://img.icons8.com/color/96/database.png" width="90"/>
+  <img src="https://img.icons8.com/color/96/combo-chart.png" width="90"/>
 </p>
 
-### 💻 *Passionate about databases, SQL, and designing efficient data systems*
+### 📊 *Passionate about data analysis, visualization, and turning data into meaningful insights*
 
 ---
 
 ## 👩‍💻 About Me
-- 🌸 Aspiring **SQL Developer**  
-- 🎓 Passionate about **databases and data management**  
-- 🖍️ Skilled in **SQL, database design, and ER modeling**  
-- 🌱 Currently learning **advanced SQL, database administration, and query optimization**  
-- ✨ Goal: Become a **skilled Database Engineer** and work on impactful data-driven projects  
+
+* 🌸 Aspiring **Data Analyst**
+* 🎓 Passionate about **Data Analysis, Data Visualization & Business Intelligence**
+* 📊 Skilled in **SQL, Excel, Data Cleaning & Data Visualization**
+* 🌱 Currently learning **Python for Data Analysis, Power BI & Advanced SQL**
+* 🔍 Interested in finding **patterns, trends, and insights from data**
+* ✨ Goal: Become a **skilled Data Analyst** and contribute to data-driven decision making
 
 ---
 
 ## 🛠️ Skills & Tools
 
-### **Databases & SQL**
+### 📊 Data Analysis
+
 <p>
-  <img src="https://img.icons8.com/color/48/mysql-logo.png"/>
-  <img src="https://img.icons8.com/color/48/postgreesql.png"/>
   <img src="https://img.icons8.com/color/48/sql.png"/>
+  <img src="https://img.icons8.com/color/48/microsoft-excel-2019.png"/>
+  <img src="https://img.icons8.com/color/48/python.png"/>
 </p>
 
-### **Tools & Platforms**
+### 📈 Data Visualization & BI
+
+<p>
+  <img src="https://img.icons8.com/color/48/power-bi.png"/>
+  <img src="https://img.icons8.com/color/48/combo-chart.png"/>
+</p>
+
+### 💻 Tools & Platforms
+
 <p>
   <img src="https://img.icons8.com/color/48/github--v1.png"/>
   <img src="https://img.icons8.com/color/48/git.png"/>
@@ -53,42 +64,58 @@
 ---
 
 ## 🎯 Projects & Goals
-- Build **SQL database projects**: Employee DB, School DB, Inventory System  
-- Learn **query optimization & indexing**  
-- Gain **database administration skills**  
-- Share **projects & SQL scripts** on GitHub for portfolio  
+
+* 📊 Build **Data Analysis Projects** using real-world datasets
+* 🧹 Practice **Data Cleaning & Data Preprocessing**
+* 🗄️ Develop **SQL projects** for data analysis
+* 📈 Create interactive **Power BI dashboards**
+* 🐍 Use **Python (Pandas & NumPy)** for data analysis
+* 📊 Improve **Data Visualization & Business Intelligence** skills
+* 🔎 Learn **Advanced SQL, Query Optimization & Statistical Analysis**
+* 🚀 Share **data projects, dashboards & SQL scripts** on GitHub
+
+---
+
+## 📚 Currently Learning
+
+* 🗄️ Advanced SQL
+* 📊 Microsoft Excel
+* 📈 Power BI
+* 🐍 Python for Data Analysis
+* 🧹 Data Cleaning & Preprocessing
+* 📉 Data Visualization
+* 📐 Basic Statistics
+* 🔍 Exploratory Data Analysis (EDA)
 
 ---
 
 ## 📬 Contact Me
+
 <p>
-  <img src="https://img.icons8.com/color/30/new-post.png"/>  
-  **Email:** nethmiayesha68@example.com
+  <img src="https://img.icons8.com/color/30/new-post.png"/>
+  <b>Email:</b> nethmiayesha68@example.com
 </p>
 
 <p>
-  <img src="https://img.icons8.com/fluency/30/linkedin.png"/>  
-  **LinkedIn:** https://www.linkedin.com/in/nethmi-ayesha-b98bb2340?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app
+  <img src="https://img.icons8.com/fluency/30/linkedin.png"/>
+  <b>LinkedIn:</b> 
+  https://www.linkedin.com/in/nethmi-ayesha-b98bb2340
 </p>
 
 ---
 
 ## ⭐ Support My Work
-If you find my projects helpful, please give a ⭐ to my repositories!  
-Your support motivates me to improve and grow as a **SQL Developer** 💜
 
+If you find my projects helpful, please give a ⭐ to my repositories!
+
+Your support motivates me to keep learning, building, and growing as a **Data Analyst** 💜
+
+---
+
+<p align="center">
+  <i>“Turning data into insights, and insights into better decisions.”</i>
+</p>
 
 <!--
-**NethmiAyesha82/NethmiAyesha82** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
+**NethmiAyesha82/NethmiAyesha82** is a ✨ _special_ ✨ repository because its `README.md` file appears on your GitHub profile.
 -->
