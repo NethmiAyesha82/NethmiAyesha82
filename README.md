@@ -93,7 +93,7 @@
 
 <p>
   <img src="https://img.icons8.com/color/30/new-post.png"/>
-  <b>Email:</b> nethmiayesha68@example.com
+  <b>Email:</b> nethmiayesha68@gmail.com
 </p>
 
 <p>
